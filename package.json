@@ -1,0 +1,19 @@
+{
+  "name": "merkle-airdrop",
+  "version": "1.0.0",
+  "description": "Gas-efficient Merkle proof airdrop with linear vesting + cliff — used by Uniswap, ENS, Optimism",
+  "scripts": {
+    "test": "hardhat test",
+    "compile": "hardhat compile",
+    "generate-tree": "node scripts/generateMerkleTree.js",
+    "deploy:local": "hardhat run scripts/deploy.js --network hardhat"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.22.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.0",
+    "@openzeppelin/merkle-tree": "^1.0.6"
+  }
+}
